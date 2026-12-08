@@ -1,0 +1,43 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-8.4.2, pluggy-1.7.0 -- <path>
+cachedir: .pytest_cache
+rootdir: <path>
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.16.0
+collecting ... collected 25 items
+
+tests/test_episode_detail.py::test_episode_detail_series_sources_retention_and_conversions PASSED [  4%]
+tests/test_episode_detail.py::test_episode_detail_hides_other_org PASSED [  8%]
+tests/test_episode_detail.py::test_episode_detail_unknown_and_deleted_episode PASSED [ 12%]
+tests/test_episode_detail.py::test_episode_detail_range_cap PASSED       [ 16%]
+tests/test_episode_detail.py::test_episode_detail_requires_role PASSED   [ 20%]
+tests/test_episodes.py::test_ranking_default_sort_by_plays PASSED        [ 24%]
+tests/test_episodes.py::test_ranking_pagination PASSED                   [ 28%]
+tests/test_episodes.py::test_ranking_sort_by_completion_rate_with_tiebreak PASSED [ 32%]
+tests/test_episodes.py::test_ranking_sort_by_intro_requests PASSED       [ 36%]
+tests/test_episodes.py::test_ranking_totals_match_overview PASSED        [ 40%]
+tests/test_episodes.py::test_ranking_rejects_illegal_sort_and_page PASSED [ 44%]
+tests/test_episodes.py::test_ranking_is_scoped_to_the_caller_org PASSED  [ 48%]
+tests/test_episodes.py::test_ranking_range_cap PASSED                    [ 52%]
+tests/test_overview.py::test_overview_totals_match_independent_sql_sum PASSED [ 56%]
+tests/test_overview.py::test_overview_trend_series_is_zero_filled PASSED [ 60%]
+tests/test_overview.py::test_overview_previous_period_and_comparison PASSED [ 64%]
+tests/test_overview.py::test_overview_completion_rate_is_play_weighted PASSED [ 68%]
+tests/test_overview.py::test_overview_production_cycle_median_matches_hand_calculation PASSED [ 72%]
+tests/test_overview.py::test_overview_cycle_uses_first_editing_transition PASSED [ 76%]
+tests/test_overview.py::test_overview_column_filter_and_unknown_column PASSED [ 80%]
+tests/test_overview.py::test_overview_range_longer_than_366_days_is_rejected PASSED [ 84%]
+tests/test_overview.py::test_overview_requires_role PASSED               [ 88%]
+tests/test_schema.py::test_server_is_postgresql_16 PASSED                [ 92%]
+tests/test_schema.py::test_migration_created_every_table PASSED          [ 96%]
+tests/test_schema.py::test_soft_delete_columns_exist PASSED              [100%]
+
+============================== warnings summary ===============================
+..\.venv\Lib\site-packages\fastapi\testclient.py:1
+  <path>
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 25 passed, 1 warning in 22.97s ========================
+exit_code=0
